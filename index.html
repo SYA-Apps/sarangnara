@@ -708,7 +708,7 @@
   <button class="go-btn resume" id="resumeBtn" style="display:none">이어서 하기</button>
   <!-- 공유는 부차적 동작이라 버튼 아닌 작은 글자 링크로 출발 아래에. 캐릭터를 안 골라도 늘 눌린다. -->
   <a class="share-link" id="shareTop" role="button" tabindex="0">🔗 친구에게 추천하기</a>
-  <a class="share-link" id="iosHint" role="button" tabindex="0" style="display:none">📲 아이폰에서 앱처럼 쓰기</a>
+  <a class="share-link" id="iosHint" role="button" tabindex="0" style="display:none">📲 아이폰 앱 받기</a>
   <!-- 구글플레이는 앱 안에도 개인정보처리방침 링크를 두라고 요구한다.
        앞의 둘은 앱에 함께 담긴 파일이라 바깥으로 나가는 링크가 아니다.
        '의견 보내기'만 바깥(메일 앱)으로 나가므로 href 를 두지 않고 스크립트가 처리한다
@@ -926,7 +926,9 @@
 <div class="toast" id="toast"></div>
 <div class="ios-guide" id="iosGuide" style="display:none" role="dialog" aria-label="아이폰에서 앱처럼 쓰기">
   <div class="ios-card">
-    <b>아이폰에서 앱처럼 쓰기</b>
+    <b>아이폰에서 쓰기</b>
+    <a class="go-btn" href="https://apps.apple.com/kr/app/id6823817450" style="display:block;text-decoration:none;font-size:18px;padding:10px 24px;margin-bottom:12px">App Store에서 앱 받기</a>
+    <p style="font-size:14px;margin:0 0 8px">앱 없이 쓰려면 사파리에서 홈 화면에 추가해요.</p>
     <img id="iosImg" alt="사파리 공유 단추를 누르고 홈 화면에 추가하는 방법" src="" width="300" height="400">
     <p id="iosText" style="display:none">사파리 아래 공유 단추를 누르고 홈 화면에 추가를 고르면 앱처럼 써요.</p>
     <button class="go-btn" id="iosClose" style="font-size:18px;padding:10px 24px">닫기</button>
@@ -3333,7 +3335,7 @@ buildMap();
    진짜 버전**(versionName(versionCode))을 물어서 적는다. 못 얻으면 숫자만 적는다.
    ⚠️ 옛 웹뷰(갤S8=크롬 72)를 지원해야 하므로 `?.`·`??` 를 쓰지 않는다. */
 (function(){
-  const APP_VER = 'v62';   // ← 웹을 고쳐 배포할 때 올린다. sw.js 의 VER 과 **같은 값으로** 맞춘다
+  const APP_VER = 'v63';   // ← 웹을 고쳐 배포할 때 올린다. sw.js 의 VER 과 **같은 값으로** 맞춘다
 
   const el = $('verTag');
   if(!el) return;
